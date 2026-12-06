@@ -1,0 +1,98 @@
+{
+  "elapsed_sec": 24.426,
+  "exp1_lorenz96_chaotic_null": {
+    "lyapunov_max": 1.643878032328701,
+    "peak_R_naive": 3.3973818436301415,
+    "peak_R_paired": 3.326220954061904,
+    "peak_R_unpaired": 3.371838311362089
+  },
+  "exp2_siopa_vs_pephimoso": {
+    "effort_pephimoso": 0.5838479999999923,
+    "effort_ratio": 5.3705692343105165,
+    "effort_siopa": 3.135596106313685,
+    "final_ke_pephimoso": 2.463365097027957,
+    "final_ke_siopa": 4.730954016751246,
+    "final_ke_storm": 4.730957944367143,
+    "permanent_ke_collapse_pct": 47.9309449376752
+  },
+  "exp3_levin_pavlovian_battery": {
+    "A_cs_used": 0.55,
+    "A_ucs_solo_crit": 0.3430132687848526,
+    "A_ucs_used": 0.3155722072820644,
+    "arms": {
+      "cs_only": {
+        "basin_pre_probe": 0,
+        "probe_peak_R": 0.016308444886714304,
+        "resting_R_pre_probe": 4.5088397015840413e-11
+      },
+      "extinction_reset": {
+        "basin_pre_probe": 0,
+        "probe_peak_R": 0.01628952004911064,
+        "resting_R_pre_probe": 2.377025901706493e-09
+      },
+      "naive": {
+        "basin_pre_probe": 0,
+        "probe_peak_R": 0.016308444881715792,
+        "resting_R_pre_probe": 0.0
+      },
+      "paired_cs_ucs": {
+        "basin_pre_probe": 1,
+        "probe_peak_R": 0.7140663528924611,
+        "resting_R_pre_probe": 4.083826951520606e-09
+      },
+      "ucs_only": {
+        "basin_pre_probe": 0,
+        "probe_peak_R": 0.01630844610152552,
+        "resting_R_pre_probe": 3.428170019650063e-09
+      },
+      "unpaired": {
+        "basin_pre_probe": 0,
+        "probe_peak_R": 0.016308598800905225,
+        "resting_R_pre_probe": 3.1081969754153095e-06
+      }
+    },
+    "conditioned_gain_ratio": 43.785067066268006
+  },
+  "exp4_discrete_lut": {
+    "agreement_pct": 100.0,
+    "continuous_epochs_tested": 480,
+    "exact_matches": 480,
+    "lut_uint16": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "op_names": [
+      "IDLE",
+      "CS_ALONE",
+      "UCS_SUB",
+      "PAIRED_CS_UCS",
+      "SIOPA_BRAKE",
+      "EXTINCTION_RESET"
+    ],
+    "python_loop_ns_per_step": 92.634
+  },
+  "gate0_conservation": {
+    "dE_flat_max": 2.1316282072803006e-14,
+    "dE_topo_max": 2.4868995751603507e-14,
+    "dZ_flat_max": 5.684341886080802e-14,
+    "eq_locked_x1": 1.543703640974237,
+    "eq_saddle_x1": 2.007502443239379,
+    "eq_storm_x1": 2.9809561194051586
+  },
+  "license": "Apache-2.0",
+  "schema": "crimson.weather_cognition_pephimoso.v1"
+}

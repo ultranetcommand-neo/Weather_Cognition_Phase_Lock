@@ -1,0 +1,1 @@
+a693d16936343e2c8360b97a35e4edac0243c7f95c4f61144eb53efe4137d00a  weather_cognition_receipt.json
