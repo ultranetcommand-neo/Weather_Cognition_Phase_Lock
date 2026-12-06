@@ -20,12 +20,21 @@ python pephimoso_weather_experiment.py
 
 All conservation checks, Lyapunov/conditioning bounds, and SHA-256 receipts (`results/weather_cognition_receipt.json`, `results/SHA256SUMS.txt`) run fail-closed on CPU (`exit 0`).
 
+## Paper & Preprint
+
+- Zenodo DOI: [10.5281/zenodo.24882657](https://doi.org/10.5281/zenodo.24882657)
+- Full Manuscript (Markdown): [PAPER.md](PAPER.md)
+- Compiled Preprint (PDF): [PAPER.pdf](PAPER.pdf)
+- Zenodo Metadata: [.zenodo.json](.zenodo.json)
+
 ## References
 
-- Charney, J. G., & DeVore, J. G. (1979). Multiple flow equilibria in the atmosphere and blocking. *Journal of the Atmospheric Sciences*, 36(7), 1205–1216.
-- De Swart, H. E. (1988). Low-order spectral models of the atmospheric circulation: A survey. *Acta Applicandae Mathematicae*, 11(1), 49–96.
-- Lorenz, E. N. (1996). Predictability: A problem partly solved. *Proc. Seminar on Predictability*, Vol. 1, ECMWF, 1–18.
-- Biswas, S., Clawson, W., & Levin, M. (2023). Learning in transcriptional network models: Computational discovery of pathway-level memory and associative conditioning. *PNAS* / *Integrative Biology* ODE conditioning protocol.
+- Charney, J. G., & DeVore, J. G. (1979). Multiple flow equilibria in the atmosphere and blocking. *Journal of the Atmospheric Sciences*, 36(7), 1205–1216. https://doi.org/10.1175/1520-0469(1979)036<1205:MFEITA>2.0.CO;2
+- De Swart, H. E. (1988). Low-order spectral models of the atmospheric circulation: A survey. *Acta Applicandae Mathematicae*, 11(1), 49–96. https://doi.org/10.1007/BF00047114
+- Lorenz, E. N. (1996). Predictability: A problem partly solved. *Proceedings of a Seminar on Predictability*, Vol. 1, ECMWF, Reading, UK, 1–18.
+- Biswas, S., Manicka, S., Hoel, E., & Levin, M. (2021). Gene regulatory networks exhibit several kinds of memory: quantification of memory in biological and random transcriptional networks. *iScience*, 24(3), 102131. https://doi.org/10.1016/j.isci.2021.102131
+- Biswas, S., Clawson, W., & Levin, M. (2022). Learning in transcriptional network models: computational discovery of pathway-level memory and effective interventions. *International Journal of Molecular Sciences*, 24(1), 285. https://doi.org/10.3390/ijms24010285
+- Gibson, M. S. (2026). Continuous Geometric Discovery, Discrete L2 Execution: Zero-Prior Block-$SO(3)$ Compilation to Cache-Resident State Tables for 1,000× Non-Abelian Extrapolation. Zenodo. https://doi.org/10.5281/zenodo.24850413
 
 ## License
 

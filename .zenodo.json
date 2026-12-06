@@ -1,0 +1,41 @@
+{
+  "doi": "10.5281/zenodo.24882657",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-05",
+  "title": "Associative Conditioning, Spontaneous Extinction, and Resonant Topographic Phase-Lock in Unmodified Atmospheric Vorticity Equations: A Falsification Study in Lorenz-96 Chaos vs. Bistable Charney-DeVore Flow",
+  "creators": [
+    {
+      "name": "Gibson, Matthew Scott",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-4167-201X"
+    }
+  ],
+  "description": "Falsifiable computational test of whether unmodified atmospheric ordinary differential equations with zero parameter/weight updates exhibit dynamical analogs of Pavlovian associative conditioning, hysteretic retention, and spontaneous unreinforced extinction under the Biswas & Levin ODE conditioning protocol. Open chaotic mixing in the 36-sector Lorenz-96 model (F = 8.0, lambda_max = +1.644/MTU) exponentially erases 5-cycle CS+UCS pairing after relaxation (Paired R = 3.326 vs. Naive R = 3.397). Conversely, the conservation-verified 6-ODE Charney-DeVore / De Swart barotropic channel over topography exhibits (1) resonant Rossby phase-locking across its index-1 saddle using 5.37x less control effort than brute counter-force damping (-47.93% permanent kinetic energy drop vs. 48.21% analytical equilibrium ceiling), (2) coincidence-gated Pavlovian conditioning across all 6 control arms (resting R < 3.2e-6 prior to probing; 43.79x conditioned CS probe gain, R = 0.7141 vs. 0.0163 across Naive, CS-Only, sub-threshold UCS-Only, Unpaired, and Reset controls), and (3) zero-prior empirical compilation of continuous ODE rollouts into a 2x6 uint16 state table (SENTINEL = 65535) achieving 480/480 (100.00%) blind multi-step synchronization, including emergent one-trial unreinforced Pavlovian extinction.",
+  "access_right": "open",
+  "license": "Apache-2.0",
+  "keywords": [
+    "atmospheric dynamics",
+    "Charney-DeVore model",
+    "Lorenz-96",
+    "associative conditioning",
+    "basal cognition",
+    "topographic Rossby waves",
+    "multiple flow equilibria",
+    "discrete state compilation"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/ultranetcommand-neo/Weather_Cognition_Phase_Lock",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24850413",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ]
+}
